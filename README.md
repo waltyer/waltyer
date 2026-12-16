@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/stif-banner.svg" alt="STIF NTERTAINMENT — Walter Stiven Beltrán Álvarez, desarrollo de software y creatividad digital" width="100%">
+<img src="./assets/stif-motion.svg" alt="STIF NTERTAINMENT — banner animado de Walter Stiven Beltrán Álvarez" width="100%">
 
 <br>
 
