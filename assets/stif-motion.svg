@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+<title id="title">STIF NTERTAINMENT | Walter Stiven Beltrán Álvarez</title>
+<desc id="desc">Banner animado de desarrollo de software con terminal, órbitas y luces neón azules y violetas.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080c18"/><stop offset=".5" stop-color="#10162a"/><stop offset="1" stop-color="#100b23"/></linearGradient>
+ <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+  <stop stop-color="#2bd8ff"><animate attributeName="stop-color" values="#2bd8ff;#7c77ff;#2bd8ff" dur="9s" repeatCount="indefinite"/></stop>
+  <stop offset=".52" stop-color="#8680ff"><animate attributeName="stop-color" values="#8680ff;#bd78ff;#8680ff" dur="9s" repeatCount="indefinite"/></stop>
+  <stop offset="1" stop-color="#bd78ff"><animate attributeName="stop-color" values="#bd78ff;#2bd8ff;#bd78ff" dur="9s" repeatCount="indefinite"/></stop>
+ </linearGradient>
+ <radialGradient id="blue"><stop stop-color="#267bcf" stop-opacity=".3"/><stop offset="1" stop-color="#267bcf" stop-opacity="0"/></radialGradient>
+ <radialGradient id="purple"><stop stop-color="#784cff" stop-opacity=".34"/><stop offset="1" stop-color="#784cff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#91a6d1" stroke-opacity=".065"/></pattern>
+ <clipPath id="rounded"><rect x="2" y="2" width="1196" height="416" rx="26"/></clipPath>
+ <clipPath id="typing"><rect x="0" y="0" width="245" height="32"><animate attributeName="width" values="0;245;245;0" keyTimes="0;.31;.91;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>@media (prefers-reduced-motion: reduce){.motion{display:none}.static-cursor{display:inline}} .mono{font-family:Consolas,Menlo,monospace} .sans{font-family:Arial,Helvetica,sans-serif}</style>
+</defs>
+<g clip-path="url(#rounded)">
+ <rect width="1200" height="420" fill="url(#bg)"/>
+ <ellipse cx="205" cy="40" rx="475" ry="220" fill="url(#blue)"><animate attributeName="cx" values="205;420;205" dur="13s" repeatCount="indefinite"/></ellipse>
+ <ellipse cx="1030" cy="310" rx="455" ry="300" fill="url(#purple)"><animate attributeName="cx" values="1030;840;1030" dur="11s" repeatCount="indefinite"/></ellipse>
+ <rect width="1200" height="420" fill="url(#grid)"/>
+ <!-- Architectural circuit traces -->
+ <g fill="none" stroke="#5b779d" stroke-width="1.4" opacity=".35">
+  <path d="M0 64h159l34-34h100"/><path d="M0 389h258l33-33h101"/><path d="M1200 79h-119l-37-37H876"/>
+  <path d="M1200 346h-138l-43 43H815"/><path d="M695 0v42l-34 34v52"/><path d="M638 420v-35l35-35v-47"/>
+ </g>
+ <g class="motion" fill="none" stroke="url(#spectrum)" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 400" filter="url(#glow)">
+  <path d="M0 64h159l34-34h100"><animate attributeName="stroke-dashoffset" from="420" to="-420" dur="7s" repeatCount="indefinite"/></path>
+  <path d="M1200 346h-138l-43 43H815"><animate attributeName="stroke-dashoffset" from="440" to="-440" dur="6.5s" repeatCount="indefinite"/></path>
+  <path d="M0 389h258l33-33h101"><animate attributeName="stroke-dashoffset" from="420" to="-420" dur="8s" repeatCount="indefinite"/></path>
+ </g>
+ <!-- Brand -->
+ <g class="sans">
+  <rect x="55" y="48" width="45" height="4" rx="2" fill="url(#spectrum)"/>
+  <text x="113" y="53" fill="#bac9e3" font-size="14" font-weight="600" letter-spacing="3">COLOMBIA / SOFTWARE &amp; DIGITAL</text>
+  <text x="51" y="160" font-size="94" font-weight="900" letter-spacing="-4" fill="#f3f6ff">STIF</text>
+  <text x="55" y="219" font-size="57" font-weight="800" letter-spacing="-1" fill="url(#spectrum)">NTERTAINMENT</text>
+  <text x="56" y="270" font-size="24" font-weight="600" fill="#e6eeff">Walter Stiven Beltrán Álvarez</text>
+  <text x="56" y="305" font-size="17" font-weight="400" fill="#a3b6d6">Desarrollo de software · Creatividad digital</text>
+ </g>
+ <!-- Code terminal -->
+ <g transform="translate(775 65)">
+  <rect x="0" y="0" width="370" height="290" rx="19" fill="#0b1020" stroke="#485478" stroke-width="1.5"/>
+  <rect x="1" y="1" width="368" height="43" rx="18" fill="#192137"/>
+  <rect x="1" y="26" width="368" height="18" fill="#192137"/>
+  <circle cx="21" cy="22" r="5" fill="#fc7986"/><circle cx="39" cy="22" r="5" fill="#f7c67d"/><circle cx="57" cy="22" r="5" fill="#54d9b4"/>
+  <text class="mono" x="185" y="27" text-anchor="middle" font-size="13" fill="#8696b5">waltyer / terminal</text>
+  <g transform="translate(21 68)" class="mono">
+   <text x="0" y="16" font-size="16" fill="#41e1ba">$</text>
+   <g transform="translate(19 0)" clip-path="url(#typing)"><text x="0" y="16" font-size="16" fill="#e4edff">stif --build future</text></g>
+   <rect class="motion" x="19" y="3" width="8" height="17" rx="1" fill="#38dcff"><animate attributeName="x" values="19;205;205;19" keyTimes="0;.31;.91;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.35;1" dur="1.3s" repeatCount="indefinite"/></rect>
+   <text x="0" y="55" font-size="14" fill="#56d7b3">[OK]</text><text x="45" y="55" font-size="14" fill="#b4bed7">Software development</text>
+   <text x="0" y="82" font-size="14" fill="#56d7b3">[OK]</text><text x="45" y="82" font-size="14" fill="#b4bed7">Digital creativity</text>
+   <text x="0" y="109" font-size="14" fill="#56d7b3">[OK]</text><text x="45" y="109" font-size="14" fill="#b4bed7">Continuous learning</text>
+   <rect x="0" y="134" width="327" height="1" fill="#27324e"/>
+   <text x="0" y="159" font-size="13" fill="#a9b9dc">STATUS</text><circle cx="76" cy="155" r="5" fill="#45dfb6"><animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></circle><text x="90" y="159" font-size="13" fill="#56d7b3">READY TO COLLABORATE</text>
+   <path d="M0 189h327" stroke="#293754" stroke-width="4" stroke-linecap="round"/>
+   <path class="motion" d="M0 189h327" stroke="url(#spectrum)" stroke-width="4" stroke-linecap="round" stroke-dasharray="60 270"><animate attributeName="stroke-dashoffset" values="330;0;-330" dur="4.5s" repeatCount="indefinite"/></path>
+  </g>
+ </g>
+ <!-- Bottom motion rail -->
+ <path d="M55 380H1145" stroke="#344164" stroke-width="1.5"/><path d="M55 380H263" stroke="url(#spectrum)" stroke-width="2"/>
+ <path class="motion" d="M55 380H1145" stroke="url(#spectrum)" stroke-width="3" stroke-linecap="round" stroke-dasharray="85 1000" opacity=".8" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="1090" to="-1090" dur="7s" repeatCount="indefinite"/></path>
+</g>
+<rect x="1" y="1" width="1198" height="418" rx="26" fill="none" stroke="#3c4c72" stroke-width="2"/>
+</svg>
