@@ -33,6 +33,8 @@ Me interesa desarrollar soluciones web y aplicaciones empresariales que sean fun
 
 **Desarrollo web**
 
+![Django](https://img.shields.io/badge/Django-172137?style=for-the-badge&logo=django&logoColor=43D9A3)
+
 ![React](https://img.shields.io/badge/React-172137?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Laravel](https://img.shields.io/badge/Laravel-172137?style=for-the-badge&logo=laravel&logoColor=FF554D)
 ![Node.js](https://img.shields.io/badge/Node.js-172137?style=for-the-badge&logo=nodedotjs&logoColor=8CC84B)
@@ -52,12 +54,14 @@ Me interesa desarrollar soluciones web y aplicaciones empresariales que sean fun
 
 | Proyecto | Descripción |
 | :--- | :--- |
-| **[SIRCE Cali](https://github.com/waltyer/SIRCE-Cali)** | Nuevo proyecto de software en preparación. Repositorio público; código y documentación pendientes de publicación. |
+| **[SIRCE Cali](https://github.com/waltyer/SIRCE-Cali)** | Sistema académico de gestión de encuestas domiciliarias: radicación, georreferenciación, rutas, control de calidad, indicadores y reportes PDF. PHP, MySQL, Leaflet y Chart.js. |
+| **Sistema de Gestión de Programación Académica** | Planificación de horarios, docentes, aulas y asignaturas, con detección de cruces. Python, Django y bases de datos relacionales. Código privado. |
+| **Logística de grados y facturación** | Aplicación empresarial en desarrollo para gestionar estudiantes, colegios, servicios, ventas y gastos. PHP y Laravel 12. Código privado. |
 | **[PsicoInterconsulta](https://github.com/waltyer/psicointerconsulta)** | Guía digital de orientación para estudiantes de Psicología, desarrollada como PWA con React, TypeScript y Vite. |
 | **[Proyecto Péndulo](https://github.com/waltyer/Proyecto-pendulo)** | Proyecto académico de métodos numéricos y simulación del movimiento de un péndulo. |
 | **[Catálogo AP](https://github.com/waltyer/catalogo-ap)** | Proyecto de catálogo digital. |
 
-[Explorar todos mis repositorios →](https://github.com/waltyer?tab=repositories)
+[Ver mi portafolio profesional →](https://waltyer.github.io/) · [Explorar repositorios públicos →](https://github.com/waltyer?tab=repositories)
 
 ## 🎬 Stif Ntertainment
 
