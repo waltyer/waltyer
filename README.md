@@ -52,6 +52,7 @@ Me interesa desarrollar soluciones web y aplicaciones empresariales que sean fun
 
 | Proyecto | Descripción |
 | :--- | :--- |
+| **[SIRCE Cali](https://github.com/waltyer/SIRCE-Cali)** | Nuevo proyecto de software en preparación. Repositorio público; código y documentación pendientes de publicación. |
 | **[PsicoInterconsulta](https://github.com/waltyer/psicointerconsulta)** | Guía digital de orientación para estudiantes de Psicología, desarrollada como PWA con React, TypeScript y Vite. |
 | **[Proyecto Péndulo](https://github.com/waltyer/Proyecto-pendulo)** | Proyecto académico de métodos numéricos y simulación del movimiento de un péndulo. |
 | **[Catálogo AP](https://github.com/waltyer/catalogo-ap)** | Proyecto de catálogo digital. |
